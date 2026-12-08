@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Large dataset & generated outputs
+data/*.csv
+artifacts/
+logs/
+reports/*.png
+reports/*.json
